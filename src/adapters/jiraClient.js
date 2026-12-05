@@ -39,7 +39,11 @@ function extractMentions(text) {
 function normalizeIssue(raw) {
   const f = raw.fields || {};
   const comments = (f.comment && f.comment.comments) || [];
-  const links = (f.issuelinks || []).filter((l) => Object.keys(l).some((k) => k.endsWith('Issue')));
+  // REST v3 issuelinks carry the linked issue under `inwardIssue` / `outwardIssue`
+  // (the other keys are link-type/relationship metadata).
+  const links = (f.issuelinks || [])
+    .filter((l) => l && (l.inwardIssue || l.outwardIssue))
+    .map((l) => ({ key: (l.inwardIssue || l.outwardIssue).key }));
   const description = f.description || '';
   const commentText = comments.map((c) => c.body || '').join(' ');
   const mentions = extractMentions(`${JSON.stringify(description)} ${JSON.stringify(commentText)}`);

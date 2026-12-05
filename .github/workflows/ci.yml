@@ -11,8 +11,10 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-audit --no-fund
-      - name: Manifest schema + cross-module validation (offline)
-        run: node scripts/validate_manifest.js
+      - name: Manifest schema + cross-module validation (offline, both variants)
+        run: |
+          node scripts/validate_manifest.js manifest.yml
+          node scripts/validate_manifest.js manifest-nograph.yml
       - name: Unit tests (node --test)
         run: node --test "test/**/*.test.js"
       - name: Deterministic benchmark harness must run & report

@@ -30,13 +30,23 @@ const { kvs } = require('@forge/kvs');
 const DEFAULTS = { maxPages: 60, maxIssues: 120, contradictionSources: 40 };
 const ISSUE_KEY_RE = /\b[A-Z][A-Z0-9]+-\d+\b/g;
 
+/** KVS read that never throws outside a Forge runtime (config defaults apply instead). */
+async function safeGet(key) {
+  try {
+    const raw = await kvs.get(key);
+    return raw === undefined ? null : raw;
+  } catch (e) {
+    return null;
+  }
+}
+
 async function getConfig() {
-  const raw = await kvs.get('cfg:scopes');
+  const raw = await safeGet('cfg:scopes');
   let scopes = [];
   if (raw) {
     try { scopes = typeof raw === 'string' ? JSON.parse(raw) : raw; } catch (e) { scopes = []; }
   }
-  const detectorsRaw = await kvs.get('cfg:detectors');
+  const detectorsRaw = await safeGet('cfg:detectors');
   let detectors = { staleness: true, contradiction: true, orphan: true, duplicate: true, owner: true };
   if (detectorsRaw) {
     try { detectors = { ...detectors, ...(typeof detectorsRaw === 'string' ? JSON.parse(detectorsRaw) : detectorsRaw) }; } catch (e) { /* defaults */ }
@@ -201,12 +211,14 @@ async function runAuditForScope({ scopeType, scopeId, limits = DEFAULTS, trigger
     counts.judged += dupRes.judged;
   }
 
-  // D5 owner gaps
+  // D5 owner gaps (staleness correlation per spec D5: "S1 if also stale")
   if (detectors.owner) {
+    const stalenessByPage = new Map(findingsByDetector.staleness.map((f) => [f.subject.ref, f.score]));
     const artifacts = pages.map((p) => ({
       pageId: p.pageId, title: p.title, url: p.url, spaceId: p.spaceId, labels: p.labels,
       inboundLinks: p.inboundLinks, openIssueRefs: issues.filter((i) => (p.text || '').includes(i.key) && i.open).length,
-      lastModified: p.lastModified, lastEditor: p.lastEditor || null, stalenessScore: 0,
+      lastModified: p.lastModified, lastEditor: p.lastEditor || null,
+      stalenessScore: stalenessByPage.get(p.pageId) || 0,
     }));
     findingsByDetector.owner = detectOwnerGaps({ now, artifacts });
   }

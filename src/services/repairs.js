@@ -63,14 +63,17 @@ function deterministicDraft(finding, kind) {
         assumptions: [],
       };
     case 'supersede_note':
-    default:
+    default: {
+      const winnerTitle = ev.precedence && ev.precedence.winner && ev.precedence.winner.title;
+      const quoteExcerpt = ev.winning_quote ? String(ev.winning_quote).slice(0, 160) : '';
       return {
-        note: ev.winning_quote
-          ? `Superseded: ${ev.precedence && ev.precedence.winner ? ev.precedence.winner.title : 'a newer decision'} contradicts this statement (${finding.gtKey}). See: ${JSON.stringify(ev.winning_quote).slice(0, 160)}`
+        note: winnerTitle
+          ? `Superseded: "${winnerTitle}" contradicts this statement (${finding.gtKey}).${quoteExcerpt ? ` Winning source says: "${quoteExcerpt}"` : ''}`
           : `Superseded by a newer source (${finding.gtKey}).`,
         rationale: 'Losing side of a contradiction gets a visible supersede banner.',
         assumptions: [],
       };
+    }
   }
 }
 

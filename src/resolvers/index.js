@@ -4,12 +4,21 @@
  * All dashboard reads/writes flow through here; every response carries an honest
  * `meta` block (storage backend, canary flags, coverage) for the UI chips.
  */
-import Resolver from '@forge/resolver';
-import { getStore } from '../persist/store';
-import { getCanaryFlags } from '../orchestrate/canary';
-import { runAuditForScope, getConfig } from '../orchestrate/runAudit';
-import { draftRepairForFinding, applyApprovedRepair } from '../services/repairs';
-import { kvs } from '@forge/kvs';
+import resolverPkg from '@forge/resolver';
+import kvsPkg from '@forge/kvs';
+import storePkg from '../persist/store.js';
+import canaryPkg from '../orchestrate/canary.js';
+import runAuditPkg from '../orchestrate/runAudit.js';
+import repairsPkg from '../services/repairs.js';
+import confClient from '../adapters/confClient.js';
+
+// ESM→CJS interop: default import = module.exports; unwrap `.default` when present.
+const Resolver = resolverPkg.default || resolverPkg;
+const kvs = kvsPkg.default || kvsPkg.kvs || kvsPkg;
+const { getStore } = storePkg;
+const { getCanaryFlags } = canaryPkg;
+const { runAuditForScope, getConfig } = runAuditPkg;
+const { draftRepairForFinding, applyApprovedRepair } = repairsPkg;
 
 const resolver = new Resolver();
 
@@ -20,6 +29,11 @@ function severityRank(s) {
 async function meta(store) {
   const flags = await getCanaryFlags();
   return { backend: store.backend, canary: { ...flags, sql: store.backend === 'sql' }, ts: new Date().toISOString() };
+}
+
+function csvEscape(v) {
+  const s = v === null || v === undefined ? '' : String(v);
+  return `"${s.replace(/"/g, '""').replace(/\r?\n/g, ' ')}"`;
 }
 
 resolver.define('getDashboard', async ({ payload }) => {
@@ -153,6 +167,35 @@ resolver.define('getBenchmark', async () => {
       recall: cases.length ? Number((detected / cases.length).toFixed(2)) : null,
     },
   };
+});
+
+resolver.define('getIssueContext', async ({ payload }) => {
+  const store = await getStore();
+  const issueKey = payload && payload.issueKey;
+  if (!issueKey) return { meta: await meta(store), pagesReferencing: 0, related: [] };
+  let pagesReferencing = 0;
+  try {
+    pagesReferencing = await confClient.countPagesReferencing(issueKey);
+  } catch (e) { /* REST/CQL unavailable → 0, UI notes degradation */ }
+  const all = await store.listFindings({ limit: 300, status: 'ALL' });
+  const needle = String(issueKey).toLowerCase();
+  const related = all
+    .filter((f) => (f.subjectRef || '').toLowerCase().includes(needle) ||
+      JSON.stringify(f.evidence && f.evidence.quotes || []).toLowerCase().includes(needle))
+    .slice(0, 10);
+  return { meta: await meta(store), issueKey, pagesReferencing, related: related.map(summarize) };
+});
+
+resolver.define('exportCsv', async ({ payload }) => {
+  const store = await getStore();
+  const { scopeType, scopeId, status } = payload || {};
+  const rows = await store.listFindings({ scopeType, scopeId, status: status || 'ALL', limit: 500 });
+  const header = 'gt_key,type,severity,score,subject_kind,subject_ref,subject_title,status,first_seen,summary';
+  const lines = rows.map((f) => [
+    f.gtKey, f.type, f.severity, f.score, f.subjectKind, f.subjectRef, f.subjectTitle,
+    f.status, f.firstSeenTs, f.evidence && f.evidence.summary,
+  ].map(csvEscape).join(','));
+  return { meta: await meta(store), csv: [header, ...lines].join('\n'), count: rows.length };
 });
 
 function summarize(f) {

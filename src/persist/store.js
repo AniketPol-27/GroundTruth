@@ -22,4 +22,12 @@ async function getStore(logger = console) {
   return cached;
 }
 
-module.exports = { getStore };
+/**
+ * Test seam: inject a store implementation (FLOW D3). Production code never calls this;
+ * unit tests use it to run resolvers/orchestration without a Forge runtime.
+ */
+function __setStoreForTests(storeImpl) {
+  cached = storeImpl;
+}
+
+module.exports = { getStore, __setStoreForTests };

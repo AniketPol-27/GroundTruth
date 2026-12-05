@@ -107,6 +107,27 @@ const EvidenceDrawer = ({ gtKey, onClose, onChanged }) => {
                 </Inline>
                 <Text>{f.evidence && f.evidence.explanation}</Text>
                 <Heading as="h4">Evidence</Heading>
+                {f.type === 'contradiction' && f.evidence.precedence && (
+                  <SectionMessage
+                    appearance="warning"
+                    title={`Precedence: "${f.evidence.precedence.winner.title}" wins`}
+                  >
+                    <Text>
+                      {f.evidence.precedence.winner.rank > f.evidence.precedence.loser.rank
+                        ? 'Higher authority (explicit decision) wins over older versions.'
+                        : 'Newer source wins (equal authority).'}
+                      {' '}Losing source: "{f.evidence.precedence.loser.title}" — the supersede-note repair banners it.
+                    </Text>
+                  </SectionMessage>
+                )}
+                {f.type === 'staleness' && f.evidence.timeline && (
+                  <Stack space="space.50">
+                    <Text weight="semibold">Timeline: page edited {String(f.evidence.timeline.last_modified || '').slice(0, 10)} → linked issues resolved after:</Text>
+                    {(f.evidence.timeline.linked_issues_resolved_after || []).slice(0, 6).map((li, i) => (
+                      <Text key={i} size="small">▪ {li.key} resolved {String(li.resolvedAt || '').slice(0, 10)}</Text>
+                    ))}
+                  </Stack>
+                )}
                 {(f.evidence.quotes || []).map((q, i) => (
                   <Stack key={i} space="space.50">
                     <Box xcss={xcss({ backgroundColor: 'color.background.neutral', padding: 'space.100', borderRadius: 'border.radius' })}>
@@ -182,6 +203,44 @@ const FindingsTable = ({ findings, onOpen }) => {
   return <DynamicTable head={head} rows={rows} rowsPerPage={10} emptyState={<Text>No findings — run an audit.</Text>} />;
 };
 
+const IssueContextCard = ({ issueKey, onChanged }) => {
+  const [data, setData] = useState(null);
+  useEffect(() => {
+    if (issueKey) invoke('getIssueContext', { issueKey }).then(setData).catch(() => {});
+  }, [issueKey]);
+  if (!issueKey) return null;
+  return (
+    <SectionMessage appearance={data && data.related.length > 0 ? 'warning' : 'info'} title={`Context of ${issueKey}`}>
+      <Stack space="space.50">
+        <Text>
+          {data ? `${data.pagesReferencing} Confluence page(s) reference this issue · ${data.related.length} finding(s) mention it` : 'Checking context…'}
+        </Text>
+        {data && data.related.map((f) => (
+          <Inline key={f.gtKey} space="space.100" alignBlock="center">
+            <Lozenge appearance={SEV_LOZENGES[f.severity] || 'default'} text={f.severity} />
+            <Text>{f.gtKey} · {TYPE_LABELS[f.type] || f.type} — {f.summary}</Text>
+            <Button appearance="subtle" onClick={() => {}}>Evidence in findings tab</Button>
+          </Inline>
+        ))}
+        {onChanged && null}
+      </Stack>
+    </SectionMessage>
+  );
+};
+
+const Sparkline = ({ history }) => {
+  if (!history || history.length < 2) return null;
+  return (
+    <Inline space="space.50" alignBlock="end">
+      {history.map((h, i) => {
+        const pct = Math.max(0, Math.min(100, h.total == null ? 0 : h.total));
+        return <Box key={i} xcss={xcss({ width: '10px', height: `${Math.max(4, Math.round((pct / 100) * 44))}px`, backgroundColor: 'color.background.brand.bold', borderRadius: 'border.radius.small' })} />;
+      })}
+      <Text size="small">last {history.length} runs</Text>
+    </Inline>
+  );
+};
+
 const App = () => {
   const [ctx, setCtx] = useState(null);
   const [scope, setScope] = useState(null);
@@ -193,6 +252,10 @@ const App = () => {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(null);
   const [pendingType, setPendingType] = useState('space');
+  const [filterType, setFilterType] = useState(null);
+  const [filterSev, setFilterSev] = useState(null);
+  const [csv, setCsv] = useState(null);
+  const issueKey = ctx && ctx.extension && ctx.extension.issue && ctx.extension.issue.key;
 
   useEffect(() => {
     (async () => {
@@ -294,6 +357,8 @@ const App = () => {
                 {score.coverageFlag === 'low_data' && <Lozenge appearance="warning" text="low data — score indicative only" />}
                 <Text size="small">last run {score.ts ? String(score.ts).slice(0, 16).replace('T', ' ') : '—'}</Text>
               </Inline>
+              <Sparkline history={dash.history} />
+              {issueKey && <IssueContextCard issueKey={issueKey} />}
               <ScoreBars subscores={score.subscores} weights={score.weights} />
               {dash && dash.counts && (
                 <Inline space="space.200">
@@ -319,7 +384,50 @@ const App = () => {
           )}
         </TabPanel>
         <TabPanel>
-          {findings ? <FindingsTable findings={findings} onOpen={setDrawer} /> : <Spinner size="large" />}
+          {findings ? (
+            <Stack space="space.100">
+              <Inline space="space.100" alignBlock="center">
+                <Select
+                  id="filter-type"
+                  spacing="compact"
+                  options={[
+                    { label: 'All types', value: '' },
+                    { label: 'Staleness', value: 'staleness' },
+                    { label: 'Contradiction', value: 'contradiction' },
+                    { label: 'Orphan', value: 'orphan' },
+                    { label: 'Duplicate', value: 'duplicate' },
+                    { label: 'Owner gap', value: 'owner' },
+                  ]}
+                  onChange={(e) => setFilterType(e.value || null)}
+                />
+                <Select
+                  id="filter-sev"
+                  spacing="compact"
+                  options={[
+                    { label: 'All severities', value: '' },
+                    { label: 'S1', value: 'S1' },
+                    { label: 'S2', value: 'S2' },
+                    { label: 'S3', value: 'S3' },
+                    { label: 'S4', value: 'S4' },
+                  ]}
+                  onChange={(e) => setFilterSev(e.value || null)}
+                />
+                <Button
+                  appearance="subtle"
+                  onClick={async () => {
+                    const res = await invoke('exportCsv', { scopeType: scope.scopeType, scopeId: scope.scopeId });
+                    setCsv(res.csv);
+                  }}
+                >
+                  Export CSV
+                </Button>
+              </Inline>
+              <FindingsTable
+                findings={findings.filter((f) => (!filterType || f.type === filterType) && (!filterSev || f.severity === filterSev))}
+                onOpen={setDrawer}
+              />
+            </Stack>
+          ) : <Spinner size="large" />}
         </TabPanel>
         <TabPanel>
           {bench && bench.cases && bench.cases.length > 0 ? (
@@ -386,6 +494,21 @@ const App = () => {
       </Tabs>
 
       <EvidenceDrawer gtKey={drawer} onClose={() => setDrawer(null)} onChanged={() => loadAll(scope)} />
+      <ModalTransition>
+        {csv && (
+          <Modal onClose={() => setCsv(null)} width="large">
+            <ModalHeader title="Findings export (CSV)" />
+            <ModalBody>
+              <Box xcss={xcss({ backgroundColor: 'color.background.neutral', padding: 'space.100', borderRadius: 'border.radius', overflowX: 'auto' })}>
+                <Text size="small">{csv.slice(0, 4000)}</Text>
+              </Box>
+            </ModalBody>
+            <ModalFooter>
+              <Button appearance="primary" onClick={() => setCsv(null)}>Done</Button>
+            </ModalFooter>
+          </Modal>
+        )}
+      </ModalTransition>
     </Stack>
   );
 };

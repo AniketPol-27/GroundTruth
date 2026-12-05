@@ -121,6 +121,21 @@ Researched against the official Forge manifest JSON schema (`@forge/manifest@13.
   native build fails here) for lint/build checks only. `forge lint` on the dev machine (CLI 16) is the
   final word; `scripts/validate_manifest.js` already validates against @forge/manifest 13.9.1 (same schema
   the CLI bundles).
+- **D20 — `manifest-nograph.yml` ships as the R2 mitigation** (spec §8/§13): identical to manifest.yml
+  minus the five `read:graph:*` scopes, with the swap procedure in its header comment. The validator takes
+  a path argument (`node scripts/validate_manifest.js manifest-nograph.yml`) and CI validates BOTH variants.
+- **D21 — Resolver file is Node-ESM compatible**: it uses `import`/`export` syntax (Forge convention), so
+  relative imports carry explicit `.js` extensions and @forge packages are unwrapped defensively
+  (`pkg.default || pkg.kvs || pkg`) because Node's CJS interop makes default import = module.exports.
+  This lets `node --test` import the resolver directly. Tests invoke definitions with the REAL runtime
+  shape: `handler({ call: { functionKey, payload }, context })` (verified from @forge/resolver source).
+  A `__setStoreForTests` seam on the store factory lets resolver/orchestration tests run without a Forge
+  runtime (mock store injected; the UI/orchestration code is unchanged).
+- **D22 — D1→D5 correlation wired in orchestration** (spec D5 "S1 if also stale"): runAudit now maps each
+  page's D1 staleness score into the D5 owner-gap artifacts (`stalenessScore`), so a stale runbook with no
+  owner escalates to S1. Caught by the orchestration test suite.
+- **D23 — issuelink normalization matches REST v3 reality**: linked issues live under `inwardIssue` /
+  `outwardIssue` keys (other issuelink keys are relationship metadata). Orphan edge-counting uses these.
 - **D19 — Scheduled audits scope configuration:** `cfg:scopes` (KVS JSON array `[{type:'space'|'project',
   id}]`) drives nightly/hourly runs; the UI Config tab "Add current scope" writes it. Manual "Audit now"
   works without configuration (judge success criterion 1). Full rescan ≈ widening the delta window when
@@ -203,13 +218,21 @@ Researched against the official Forge manifest JSON schema (`@forge/manifest@13.
 - **[2026-12-05] forge build lint check (CLI 14.2.0)** caught the compatibility rule (D17) — fixed to
   jira.required only. esbuild bundle check of `src/frontend/index.jsx` passes (no UI Kit component-name
   errors; `Grid` import removed — not in @forge/react 12.6.0).
+- **[2026-12-05] "Everything possible without a Forge login" pass:**
+  `manifest-nograph.yml` (D20) · per-issue context (`getIssueContext` resolver + issue-panel card, F1) ·
+  findings filters + CSV export (`exportCsv` resolver + UI modal, F3) · score sparkline (bars from
+  history) · precedence banner + staleness timeline in the evidence drawer (F2) · test seams + suites for
+  budgets/delta/repairs/adapters-normalization/orchestration-with-mocked-store/resolver-flows (D21) —
+  **107/107 tests green** · docs/DEVPOST.md submission draft · .nvmrc · CI validates both manifests.
+  Bugs found & fixed while testing: issuelink keys (D23), D1→D5 staleness wiring (D22), supersede-note
+  draft now always names the winning source.
 
 ## 5. Current status / next steps
 
 **Done this session:** full deterministic core (D1–D6), storage, adapters, orchestration, Rovo agent actions,
 MCP tools, UI Kit dashboard, prompts, skill, seed script, docs, CI. Tests green; manifest validates offline.
 
-**Verification status at end of this session:** `npm test` → 79/79 green · `npm run validate:manifest` →
+**Verification status at end of this session:** `npm test` → 107/107 green · `npm run validate:manifest` →
 schema + cross-module pass · `npm run benchmark` → P/R/F1 1.00 (deterministic) · esbuild bundle OK ·
 `forge build` lint passes except the login step (no Atlassian login in this environment).
 

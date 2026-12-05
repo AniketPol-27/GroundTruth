@@ -1,6 +1,7 @@
 /**
  * Offline manifest validation against the @forge/manifest JSON schema (no Forge login needed).
- * Usage: node scripts/validate_manifest.js
+ * Usage: node scripts/validate_manifest.js [path/to/manifest.yml]
+ *        (defaults to manifest.yml; also validates manifest-nograph.yml in CI)
  *
  * Note: the currently published @forge/manifest schema does not yet carry the `app.rovo`
  * block (announced 2026-10-23, enforced 2027-01-05). Our manifest ships without it for now
@@ -27,7 +28,9 @@ const schemaPath = path.join(__dirname, '..', 'node_modules', '@forge', 'manifes
 const manifestPath = path.join(__dirname, '..', 'manifest.yml');
 
 const schema = JSON.parse(fs.readFileSync(schemaPath, 'utf8'));
-const manifest = yaml.load(fs.readFileSync(manifestPath, 'utf8'));
+const manifestArg = process.argv[2] || 'manifest.yml';
+const manifestFile = path.join(__dirname, '..', manifestArg);
+const manifest = yaml.load(fs.readFileSync(manifestFile, 'utf8'));
 
 const ajv = new Ajv({ allErrors: true, strict: false, allowUnionTypes: true });
 const validate = ajv.compile(schema);

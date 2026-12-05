@@ -1,0 +1,346 @@
+# GroundTruth — NO-GRAPH manifest variant (R2 mitigation, spec §8/§13)
+#
+# Use this variant ONLY if the sharing link / distribution refuses the main manifest
+# because of Teamwork-Graph scopes (see FLOW.md §1 R2 note and docs/INSTALL.md).
+# Everything else is byte-identical to manifest.yml; the TWG adapter's canary simply
+# fails and the audit falls back to REST (the dashboard shows "TWG fallback (REST)").
+#
+# Swap procedure (day-one test, judge-machine only):
+#   cp manifest.yml manifest-graph.yml.bak && cp manifest-nograph.yml manifest.yml
+#   forge deploy && forge install --upgrade
+# Keep the SAME app id (never re-register).
+# GroundTruth — Context Integrity & AI-Grounding Auditor (no-graph variant)
+# Manifest follows GroundTruth_Spec.pdf §8, adjusted to verified Forge schema facts (FLOW.md §1).
+# NOTE: `forge register` writes the real app id over the placeholder below.
+app:
+  id: ari:cloud:ecosystem::app/00000000-0000-0000-0000-000000000000
+  runtime:
+    name: nodejs24.x
+    memoryMB: 512
+  compatibility:
+    jira:
+      required: true
+    confluence:
+      required: false
+  # TODO(2026-12-31): uncomment `rovo` before 5 Jan 2027 (mandatory for apps with rovo:mcp/rovo:skill).
+  # If `forge lint` on your CLI rejects it earlier, keep it commented until then — not needed for Codegeist.
+  # rovo:
+  #   tag: gtruth
+  #   description: Context health audits for Jira and Confluence
+  #   keywords: [context-health, findings, evidence]
+
+permissions:
+  scopes:
+    # Jira
+    - read:jira-work          # issues, JQL, links, changelogs (D1/D3/D5)
+    - write:jira-work         # approved link-suggestion comments (F4)
+    - read:jira-user          # owner-gap inactivity checks, candidate owners (D5)
+    # Confluence
+    - read:confluence-content.all  # v1 CQL + page bodies/versions (D1/D2/D4)
+    - read:page:confluence         # v2 pages
+    - read:space:confluence        # v2 spaces (scope pickers)
+    - write:page:confluence        # approved supersede/sidecar pages (F4)
+    - write:confluence-content     # approved comments/banners (F4)
+    # Storage (config, caches, fallback store)
+    - storage:app
+    # Rovo
+    - read:chat:rovo               # required for rovo:agent
+
+modules:
+  # ── User surfaces (UI Kit, one shared frontend resource) ─────────────────────────────
+  jira:projectPage:
+    - key: gt-project-page
+      resource: gt-ui
+      render: native
+      resolver:
+        function: gt-resolver
+      title: Context Health
+
+  jira:issuePanel:
+    - key: gt-issue-panel
+      resource: gt-ui
+      render: native
+      resolver:
+        function: gt-resolver
+      icon: resource:gt-icons;icons/gt.svg
+      title: Context Health
+
+  macro:
+    - key: gt-macro
+      resource: gt-ui
+      render: native
+      resolver:
+        function: gt-resolver
+      title: Context Health
+      description: Embeds the GroundTruth context health report for a space.
+
+  # ── Rovo actions (also the MCP tools; FLOW.md F3/F6) ────────────────────────────────
+  action:
+    - key: get-health-score
+      name: Get health score
+      function: act-health
+      actionVerb: GET
+      description: >
+        Returns the 0-100 context health score with five sub-scores (staleness, contradiction,
+        orphan, duplicate, owner) for a Jira project or Confluence space.
+      inputs:
+        scope_type:
+          title: Scope type
+          type: string
+          required: false
+          description: "'project' or 'space'; omit to use the current context"
+        scope_id:
+          title: Scope id
+          type: string
+          required: false
+          description: "Jira project key or Confluence space id/key"
+
+    - key: list-findings
+      name: List context findings
+      function: act-findings
+      actionVerb: GET
+      description: >
+        Lists context defects (staleness, contradiction, orphan, duplicate, owner gap) with
+        severity and status, filterable by scope, type, severity or status.
+      inputs:
+        scope_type:
+          title: Scope type
+          type: string
+          required: false
+          description: "'project' or 'space'"
+        scope_id:
+          title: Scope id
+          type: string
+          required: false
+          description: "Jira project key or Confluence space id/key"
+        type:
+          title: Finding type
+          type: string
+          required: false
+          description: "One of: staleness, contradiction, orphan, duplicate, owner"
+        severity:
+          title: Severity
+          type: string
+          required: false
+          description: "One of: S1, S2, S3, S4"
+        limit:
+          title: Limit
+          type: integer
+          required: false
+          description: "Max findings to return (default 20)"
+
+    - key: get-finding-evidence
+      name: Get finding evidence
+      function: act-evidence
+      actionVerb: GET
+      description: >
+        Returns the full evidence for one finding (quotes, links, timestamps, score breakdown)
+        by its GT-key. Ground every answer about a finding in this evidence.
+      inputs:
+        gt_key:
+          title: Finding key
+          type: string
+          required: true
+          description: "Finding key like GT-000007"
+
+    - key: staleness-report
+      name: Staleness report
+      function: act-stale
+      actionVerb: GET
+      description: >
+        Ranks the stalest pages/documentation in a Confluence space with churn evidence
+        (how many linked issues were resolved after the page was last edited).
+      inputs:
+        space_id:
+          title: Confluence space id
+          type: string
+          required: false
+          description: "Confluence space id; omit for current space context"
+        min_score:
+          title: Minimum score
+          type: number
+          required: false
+          description: "Minimum staleness score 0-1 (default 0.65)"
+
+    - key: find-contradictions
+      name: Find contradictions
+      function: act-contra
+      actionVerb: GET
+      description: >
+        Finds pairs of sources asserting incompatible facts (e.g. runbook vs ADR) for a scope,
+        with both quotes, the precedence verdict and which source wins.
+      inputs:
+        scope_type:
+          title: Scope type
+          type: string
+          required: false
+          description: "'project' or 'space'"
+        scope_id:
+          title: Scope id
+          type: string
+          required: false
+          description: "Jira project key or Confluence space id/key"
+        query:
+          title: Topic query
+          type: string
+          required: false
+          description: "Optional topic filter, e.g. a subject like 'deploy window'"
+
+    - key: orphan-work
+      name: Orphan work
+      function: act-orphan
+      actionVerb: GET
+      description: >
+        Lists open work items with zero context edges (no issue links, no page references,
+        no comment URLs) — context islands invisible to the graph of work.
+      inputs:
+        project_key:
+          title: Project key
+          type: string
+          required: false
+          description: "Jira project key; omit for current project context"
+
+    - key: suggest-context-links
+      name: Suggest context links
+      function: act-suggest
+      actionVerb: GET
+      description: >
+        Returns ranked suggestions (related issues/pages) to link into an orphan work item,
+        with rationale. Suggestions are proposals only; nothing is linked automatically.
+      inputs:
+        gt_key:
+          title: Finding key
+          type: string
+          required: true
+          description: "Orphan finding key like GT-000012"
+
+    - key: create-repair-proposal
+      name: Create repair proposal
+      function: act-repair
+      actionVerb: CREATE
+      description: >
+        Creates a repair proposal (draft update text, link suggestions, merge plan, owner
+        proposal or supersede note) for a finding. Creates a proposal only — never applies
+        it. A human must approve in the Context Health panel.
+      inputs:
+        gt_key:
+          title: Finding key
+          type: string
+          required: true
+          description: "Finding key like GT-000007"
+        kind:
+          title: Repair kind
+          type: string
+          required: false
+          description: "draft_update | link_suggestions | merge_plan | owner_proposal | supersede_note (defaults to the finding's natural repair)"
+
+    - key: update-finding-status
+      name: Update finding status
+      function: act-status
+      actionVerb: UPDATE
+      description: >
+        Updates the lifecycle status of a finding: acknowledge, resolved, or false_positive
+        (dismissed). Ask the user to confirm before calling.
+      inputs:
+        gt_key:
+          title: Finding key
+          type: string
+          required: true
+          description: "Finding key like GT-000007"
+        status:
+          title: Status
+          type: string
+          required: true
+          description: "One of: acknowledged, resolved, false_positive, open"
+
+  # ── Rovo agent ───────────────────────────────────────────────────────────────────────
+  rovo:agent:
+    - key: groundtruth-agent
+      name: GroundTruth
+      description: >
+        Audits Jira & Confluence context health: stale docs, contradictions, orphan work,
+        duplicates, owner gaps — always answers with evidence and links.
+      prompt: resource:gt-prompts;agent-prompt.md
+      conversationStarters:
+        - How healthy is this space?
+        - What contradicts ADR-014?
+        - Why is this page stale?
+        - Which work items have no context links?
+        - Draft a fix for finding GT-102
+      actions:
+        - get-health-score
+        - list-findings
+        - get-finding-evidence
+        - staleness-report
+        - find-contradictions
+        - orphan-work
+        - suggest-context-links
+        - create-repair-proposal
+        - update-finding-status
+
+  # ── MCP server (exposes the GET actions as tools; max one per app) ───────────────────
+  rovo:mcp:
+    - key: groundtruth-mcp
+      name: GroundTruth
+      tools:
+        - get-health-score
+        - list-findings
+        - get-finding-evidence
+        - staleness-report
+        - find-contradictions
+        - orphan-work
+
+  # ── Reusable skill for third-party agents ────────────────────────────────────────────
+  rovo:skill:
+    - key: context-first-skill
+      source:
+        dir: skills/context-first
+
+  # ── Persistence service (Forge SQL; primary store) ───────────────────────────────────
+  sql:
+    - key: gt-sql
+      engine: mysql
+
+  # ── Scheduled audits ─────────────────────────────────────────────────────────────────
+  scheduledTrigger:
+    - key: nightly-full-audit
+      function: run-audit
+      interval: day
+    - key: hourly-delta
+      function: run-delta
+      interval: hour
+
+  # ── Functions ────────────────────────────────────────────────────────────────────────
+  function:
+    - key: gt-resolver
+      handler: resolvers/index.handler
+    - key: act-health
+      handler: index.actHealth
+    - key: act-findings
+      handler: index.actFindings
+    - key: act-evidence
+      handler: index.actEvidence
+    - key: act-stale
+      handler: index.actStale
+    - key: act-contra
+      handler: index.actContra
+    - key: act-orphan
+      handler: index.actOrphan
+    - key: act-suggest
+      handler: index.actSuggest
+    - key: act-repair
+      handler: index.actRepair
+    - key: act-status
+      handler: index.actStatus
+    - key: run-audit
+      handler: index.runAuditTrigger
+    - key: run-delta
+      handler: index.runDeltaTrigger
+
+resources:
+  - key: gt-ui
+    path: src/frontend/index.jsx
+  - key: gt-prompts
+    path: resources/prompts
+  - key: gt-icons
+    path: static/icons
