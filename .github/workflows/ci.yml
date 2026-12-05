@@ -1,0 +1,21 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Manifest schema + cross-module validation (offline)
+        run: node scripts/validate_manifest.js
+      - name: Unit tests (node --test)
+        run: node --test "test/**/*.test.js"
+      - name: Deterministic benchmark harness must run & report
+        run: node seed/benchmark.js
+      - name: Frontend bundle smoke-check (esbuild)
+        run: npx esbuild src/frontend/index.jsx --bundle --outfile=/dev/null --jsx=automatic --platform=browser --log-level=error

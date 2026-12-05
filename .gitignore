@@ -1,0 +1,19 @@
+# Forge build artifacts
+node_modules/
+static/ui/build/
+dist/
+src/frontend/*.bundle*
+
+# Environment / secrets
+.env
+*.local
+forge-variables/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,57 @@
+{
+  "now": "2026-12-20T00:00:00Z",
+  "metrics": {
+    "staleness": {
+      "expected": 10,
+      "tp": 10,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "contradiction": {
+      "expected": 10,
+      "tp": 10,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "orphan": {
+      "expected": 10,
+      "tp": 10,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "duplicate": {
+      "expected": 10,
+      "tp": 10,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "owner": {
+      "expected": 0,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "health_score": {
+    "seeded_scope": 13.63,
+    "clean_control": 100,
+    "separation": 86.37
+  },
+  "misses": [],
+  "false_positives": []
+}

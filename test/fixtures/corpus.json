@@ -1,0 +1,2321 @@
+{
+  "now": "2026-12-20T00:00:00Z",
+  "pages": [
+    {
+      "pageId": "pg001",
+      "title": "ST-01 Stale page pg001",
+      "spaceId": "BENCH",
+      "lastModified": "2026-05-14T00:00:00.000Z",
+      "version": 3,
+      "labels": [
+        "runbook"
+      ],
+      "text": "Operations procedure for the seeded service pg001. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg001",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg001-I0",
+          "resolvedAt": "2026-05-22T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I0"
+        },
+        {
+          "key": "pg001-I1",
+          "resolvedAt": "2026-05-29T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I1"
+        },
+        {
+          "key": "pg001-I2",
+          "resolvedAt": "2026-06-06T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I2"
+        },
+        {
+          "key": "pg001-I3",
+          "resolvedAt": "2026-06-13T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I3"
+        },
+        {
+          "key": "pg001-I4",
+          "resolvedAt": "2026-06-21T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I4"
+        },
+        {
+          "key": "pg001-I5",
+          "resolvedAt": "2026-06-28T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I5"
+        },
+        {
+          "key": "pg001-I6",
+          "resolvedAt": "2026-07-06T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I6"
+        },
+        {
+          "key": "pg001-I7",
+          "resolvedAt": "2026-07-13T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I7"
+        },
+        {
+          "key": "pg001-I8",
+          "resolvedAt": "2026-07-21T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I8"
+        },
+        {
+          "key": "pg001-I9",
+          "resolvedAt": "2026-07-28T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I9"
+        },
+        {
+          "key": "pg001-I10",
+          "resolvedAt": "2026-08-05T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I10"
+        },
+        {
+          "key": "pg001-I11",
+          "resolvedAt": "2026-08-12T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg001-I11"
+        }
+      ]
+    },
+    {
+      "pageId": "pg002",
+      "title": "ST-02 Stale page pg002",
+      "spaceId": "BENCH",
+      "lastModified": "2026-04-24T00:00:00.000Z",
+      "version": 3,
+      "labels": [],
+      "text": "Operations procedure for the seeded service pg002. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg002",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg002-I0",
+          "resolvedAt": "2026-05-01T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I0"
+        },
+        {
+          "key": "pg002-I1",
+          "resolvedAt": "2026-05-08T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I1"
+        },
+        {
+          "key": "pg002-I2",
+          "resolvedAt": "2026-05-15T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I2"
+        },
+        {
+          "key": "pg002-I3",
+          "resolvedAt": "2026-05-22T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I3"
+        },
+        {
+          "key": "pg002-I4",
+          "resolvedAt": "2026-05-29T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I4"
+        },
+        {
+          "key": "pg002-I5",
+          "resolvedAt": "2026-06-05T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I5"
+        },
+        {
+          "key": "pg002-I6",
+          "resolvedAt": "2026-06-12T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I6"
+        },
+        {
+          "key": "pg002-I7",
+          "resolvedAt": "2026-06-19T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I7"
+        },
+        {
+          "key": "pg002-I8",
+          "resolvedAt": "2026-06-26T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I8"
+        },
+        {
+          "key": "pg002-I9",
+          "resolvedAt": "2026-07-03T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg002-I9"
+        }
+      ]
+    },
+    {
+      "pageId": "pg003",
+      "title": "ST-03 Stale page pg003",
+      "spaceId": "BENCH",
+      "lastModified": "2026-06-03T00:00:00.000Z",
+      "version": 3,
+      "labels": [
+        "adr"
+      ],
+      "text": "Operations procedure for the seeded service pg003. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg003",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg003-I0",
+          "resolvedAt": "2026-06-11T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg003-I0"
+        },
+        {
+          "key": "pg003-I1",
+          "resolvedAt": "2026-06-18T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg003-I1"
+        },
+        {
+          "key": "pg003-I2",
+          "resolvedAt": "2026-06-26T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg003-I2"
+        },
+        {
+          "key": "pg003-I3",
+          "resolvedAt": "2026-07-03T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg003-I3"
+        },
+        {
+          "key": "pg003-I4",
+          "resolvedAt": "2026-07-11T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg003-I4"
+        },
+        {
+          "key": "pg003-I5",
+          "resolvedAt": "2026-07-18T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg003-I5"
+        },
+        {
+          "key": "pg003-I6",
+          "resolvedAt": "2026-07-26T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg003-I6"
+        },
+        {
+          "key": "pg003-I7",
+          "resolvedAt": "2026-08-02T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg003-I7"
+        }
+      ]
+    },
+    {
+      "pageId": "pg004",
+      "title": "ST-04 Stale page pg004",
+      "spaceId": "BENCH",
+      "lastModified": "2026-04-04T00:00:00.000Z",
+      "version": 3,
+      "labels": [],
+      "text": "Operations procedure for the seeded service pg004. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg004",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg004-I0",
+          "resolvedAt": "2026-04-12T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg004-I0"
+        },
+        {
+          "key": "pg004-I1",
+          "resolvedAt": "2026-04-19T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg004-I1"
+        },
+        {
+          "key": "pg004-I2",
+          "resolvedAt": "2026-04-27T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg004-I2"
+        },
+        {
+          "key": "pg004-I3",
+          "resolvedAt": "2026-05-04T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg004-I3"
+        },
+        {
+          "key": "pg004-I4",
+          "resolvedAt": "2026-05-12T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg004-I4"
+        },
+        {
+          "key": "pg004-I5",
+          "resolvedAt": "2026-05-19T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg004-I5"
+        }
+      ]
+    },
+    {
+      "pageId": "pg005",
+      "title": "ST-05 Stale page pg005",
+      "spaceId": "BENCH",
+      "lastModified": "2026-06-23T00:00:00.000Z",
+      "version": 3,
+      "labels": [
+        "onboarding"
+      ],
+      "text": "Operations procedure for the seeded service pg005. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg005",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg005-I0",
+          "resolvedAt": "2026-06-30T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg005-I0"
+        },
+        {
+          "key": "pg005-I1",
+          "resolvedAt": "2026-07-07T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg005-I1"
+        },
+        {
+          "key": "pg005-I2",
+          "resolvedAt": "2026-07-14T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg005-I2"
+        },
+        {
+          "key": "pg005-I3",
+          "resolvedAt": "2026-07-22T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg005-I3"
+        },
+        {
+          "key": "pg005-I4",
+          "resolvedAt": "2026-07-29T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg005-I4"
+        },
+        {
+          "key": "pg005-I5",
+          "resolvedAt": "2026-08-05T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg005-I5"
+        },
+        {
+          "key": "pg005-I6",
+          "resolvedAt": "2026-08-12T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg005-I6"
+        }
+      ]
+    },
+    {
+      "pageId": "pg006",
+      "title": "ST-06 Stale page pg006",
+      "spaceId": "BENCH",
+      "lastModified": "2026-06-03T00:00:00.000Z",
+      "version": 3,
+      "labels": [],
+      "text": "Operations procedure for the seeded service pg006. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg006",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg006-I0",
+          "resolvedAt": "2026-06-09T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg006-I0"
+        },
+        {
+          "key": "pg006-I1",
+          "resolvedAt": "2026-06-16T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg006-I1"
+        },
+        {
+          "key": "pg006-I2",
+          "resolvedAt": "2026-06-22T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg006-I2"
+        },
+        {
+          "key": "pg006-I3",
+          "resolvedAt": "2026-06-28T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg006-I3"
+        },
+        {
+          "key": "pg006-I4",
+          "resolvedAt": "2026-07-04T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg006-I4"
+        },
+        {
+          "key": "pg006-I5",
+          "resolvedAt": "2026-07-11T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg006-I5"
+        },
+        {
+          "key": "pg006-I6",
+          "resolvedAt": "2026-07-17T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg006-I6"
+        },
+        {
+          "key": "pg006-I7",
+          "resolvedAt": "2026-07-23T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg006-I7"
+        }
+      ]
+    },
+    {
+      "pageId": "pg007",
+      "title": "ST-07 Stale page pg007",
+      "spaceId": "BENCH",
+      "lastModified": "2026-06-13T00:00:00.000Z",
+      "version": 3,
+      "labels": [
+        "decision"
+      ],
+      "text": "Operations procedure for the seeded service pg007. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg007",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg007-I0",
+          "resolvedAt": "2026-06-20T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg007-I0"
+        },
+        {
+          "key": "pg007-I1",
+          "resolvedAt": "2026-06-26T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg007-I1"
+        },
+        {
+          "key": "pg007-I2",
+          "resolvedAt": "2026-07-03T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg007-I2"
+        },
+        {
+          "key": "pg007-I3",
+          "resolvedAt": "2026-07-10T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg007-I3"
+        },
+        {
+          "key": "pg007-I4",
+          "resolvedAt": "2026-07-16T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg007-I4"
+        },
+        {
+          "key": "pg007-I5",
+          "resolvedAt": "2026-07-23T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg007-I5"
+        }
+      ]
+    },
+    {
+      "pageId": "pg008",
+      "title": "ST-08 Stale page pg008",
+      "spaceId": "BENCH",
+      "lastModified": "2026-06-23T00:00:00.000Z",
+      "version": 3,
+      "labels": [],
+      "text": "Operations procedure for the seeded service pg008. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg008",
+      "inboundLinks": 6,
+      "issues": [
+        {
+          "key": "pg008-I0",
+          "resolvedAt": "2026-07-03T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg008-I0"
+        },
+        {
+          "key": "pg008-I1",
+          "resolvedAt": "2026-07-13T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg008-I1"
+        },
+        {
+          "key": "pg008-I2",
+          "resolvedAt": "2026-07-23T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg008-I2"
+        },
+        {
+          "key": "pg008-I3",
+          "resolvedAt": "2026-08-02T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg008-I3"
+        },
+        {
+          "key": "pg008-I4",
+          "resolvedAt": "2026-08-12T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg008-I4"
+        },
+        {
+          "key": "pg008-I5",
+          "resolvedAt": "2026-08-22T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg008-I5"
+        }
+      ]
+    },
+    {
+      "pageId": "pg009",
+      "title": "ST-09 Stale page pg009",
+      "spaceId": "BENCH",
+      "lastModified": "2026-07-03T00:00:00.000Z",
+      "version": 3,
+      "labels": [
+        "runbook"
+      ],
+      "text": "Operations procedure for the seeded service pg009. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg009",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg009-I0",
+          "resolvedAt": "2026-07-09T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg009-I0"
+        },
+        {
+          "key": "pg009-I1",
+          "resolvedAt": "2026-07-14T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg009-I1"
+        },
+        {
+          "key": "pg009-I2",
+          "resolvedAt": "2026-07-20T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg009-I2"
+        },
+        {
+          "key": "pg009-I3",
+          "resolvedAt": "2026-07-26T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg009-I3"
+        },
+        {
+          "key": "pg009-I4",
+          "resolvedAt": "2026-07-31T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg009-I4"
+        },
+        {
+          "key": "pg009-I5",
+          "resolvedAt": "2026-08-06T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg009-I5"
+        },
+        {
+          "key": "pg009-I6",
+          "resolvedAt": "2026-08-11T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg009-I6"
+        },
+        {
+          "key": "pg009-I7",
+          "resolvedAt": "2026-08-17T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg009-I7"
+        }
+      ]
+    },
+    {
+      "pageId": "pg010",
+      "title": "ST-10 Stale page pg010",
+      "spaceId": "BENCH",
+      "lastModified": "2026-07-13T00:00:00.000Z",
+      "version": 3,
+      "labels": [],
+      "text": "Operations procedure for the seeded service pg010. This page describes the weekly maintenance task.",
+      "url": "https://bench.invalid/wiki/pages/pg010",
+      "inboundLinks": 3,
+      "issues": [
+        {
+          "key": "pg010-I0",
+          "resolvedAt": "2026-07-19T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I0"
+        },
+        {
+          "key": "pg010-I1",
+          "resolvedAt": "2026-07-24T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I1"
+        },
+        {
+          "key": "pg010-I2",
+          "resolvedAt": "2026-07-30T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I2"
+        },
+        {
+          "key": "pg010-I3",
+          "resolvedAt": "2026-08-04T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I3"
+        },
+        {
+          "key": "pg010-I4",
+          "resolvedAt": "2026-08-10T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I4"
+        },
+        {
+          "key": "pg010-I5",
+          "resolvedAt": "2026-08-15T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I5"
+        },
+        {
+          "key": "pg010-I6",
+          "resolvedAt": "2026-08-21T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I6"
+        },
+        {
+          "key": "pg010-I7",
+          "resolvedAt": "2026-08-26T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I7"
+        },
+        {
+          "key": "pg010-I8",
+          "resolvedAt": "2026-09-01T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I8"
+        },
+        {
+          "key": "pg010-I9",
+          "resolvedAt": "2026-09-06T00:00:00.000Z",
+          "open": false,
+          "priority": "Medium",
+          "url": "https://bench.invalid/browse/pg010-I9"
+        }
+      ]
+    },
+    {
+      "pageId": "pg011",
+      "title": "Space navigation handbook",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-19T00:00:00.000Z",
+      "version": 2,
+      "labels": [
+        "runbook"
+      ],
+      "text": "navigate spaces, favourites, and the space directory. (fixture pg011)",
+      "url": "https://bench.invalid/wiki/pages/pg011",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg011-H0",
+          "resolvedAt": "2026-12-17T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg012",
+      "title": "Password and MFA reset flow",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-18T00:00:00.000Z",
+      "version": 2,
+      "labels": [
+        "runbook"
+      ],
+      "text": "reset your password, enrol MFA devices, recover accounts. (fixture pg012)",
+      "url": "https://bench.invalid/wiki/pages/pg012",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg012-H0",
+          "resolvedAt": "2026-12-16T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg013",
+      "title": "Meeting room booking rules",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-17T00:00:00.000Z",
+      "version": 2,
+      "labels": [
+        "runbook"
+      ],
+      "text": "book rooms via calendar, capacity limits, cancellation windows. (fixture pg013)",
+      "url": "https://bench.invalid/wiki/pages/pg013",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg013-H0",
+          "resolvedAt": "2026-12-15T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg014",
+      "title": "Travel reimbursement steps",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-16T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "submit receipts, per-diem rates, approval chain for expenses. (fixture pg014)",
+      "url": "https://bench.invalid/wiki/pages/pg014",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg014-H0",
+          "resolvedAt": "2026-12-14T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg015",
+      "title": "Office building access cards",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-15T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "request badges, visitor sign-in, lost card procedure. (fixture pg015)",
+      "url": "https://bench.invalid/wiki/pages/pg015",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg015-H0",
+          "resolvedAt": "2026-12-13T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg016",
+      "title": "Standing desk adjustment guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-14T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "ergonomic heights, monitor arms, cable management. (fixture pg016)",
+      "url": "https://bench.invalid/wiki/pages/pg016",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg016-H0",
+          "resolvedAt": "2026-12-12T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg017",
+      "title": "Printer and scanner setup",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-13T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "driver installation, scan-to-email, toner replacement. (fixture pg017)",
+      "url": "https://bench.invalid/wiki/pages/pg017",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg017-H0",
+          "resolvedAt": "2026-12-11T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg018",
+      "title": "Coffee machine maintenance rota",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-12T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "descaling schedule, bean restocking, filter changes. (fixture pg018)",
+      "url": "https://bench.invalid/wiki/pages/pg018",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg018-H0",
+          "resolvedAt": "2026-12-10T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg019",
+      "title": "Library book loan policy",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-11T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "loan periods, renewals, late fees, reservation queue. (fixture pg019)",
+      "url": "https://bench.invalid/wiki/pages/pg019",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg019-H0",
+          "resolvedAt": "2026-12-09T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg020",
+      "title": "Bicycle parking registration",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "rack allocation, registration form, removal notice. (fixture pg020)",
+      "url": "https://bench.invalid/wiki/pages/pg020",
+      "inboundLinks": 2,
+      "issues": [
+        {
+          "key": "pg020-H0",
+          "resolvedAt": "2026-12-08T00:00:00.000Z",
+          "open": false,
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "pageId": "pg901",
+      "title": "CT-01 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "We deploy on Fridays at 17:00 for the payments service.\nOwner notes: CT-01 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg901",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg902",
+      "title": "CT-01 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [
+        "adr",
+        "decision"
+      ],
+      "text": "No Friday deploys allowed for the payments service.\nDecision record for CT-01 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg902",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg903",
+      "title": "CT-02 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "The SLA for incident response is 4 hours on weekdays.\nOwner notes: CT-02 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg903",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg904",
+      "title": "CT-02 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "The SLA for incident response is 2 hours on weekdays.\nDecision record for CT-02 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg904",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg905",
+      "title": "CT-03 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "We migrate customer data on Saturdays during the quiet window.\nOwner notes: CT-03 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg905",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg906",
+      "title": "CT-03 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [
+        "adr",
+        "decision"
+      ],
+      "text": "Data migration on Saturdays is prohibited for customer records.\nDecision record for CT-03 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg906",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg907",
+      "title": "CT-04 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Deployments ship at 6am London time every release day.\nOwner notes: CT-04 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg907",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg908",
+      "title": "CT-04 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Deployments never ship at 6am London time on release day.\nDecision record for CT-04 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg908",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg909",
+      "title": "CT-05 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "The rollback window closes 30 minutes after each release.\nOwner notes: CT-05 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg909",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg910",
+      "title": "CT-05 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "The rollback window closes 90 minutes after each release.\nDecision record for CT-05 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg910",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg911",
+      "title": "CT-06 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "We approve releases with one review from the platform team.\nOwner notes: CT-06 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg911",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg912",
+      "title": "CT-06 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-07-23T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "One review from the platform team is not allowed to approve releases.\nDecision record for CT-06 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg912",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg913",
+      "title": "CT-07 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Backups run nightly at 23:00 for the billing database.\nOwner notes: CT-07 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg913",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg914",
+      "title": "CT-07 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [
+        "adr",
+        "decision"
+      ],
+      "text": "Backups for the billing database must not run nightly at 23:00.\nDecision record for CT-07 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg914",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg915",
+      "title": "CT-08 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "The process requires two approvers for production deploys.\nOwner notes: CT-08 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg915",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg916",
+      "title": "CT-08 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Production deploys on the process do not require two approvers.\nDecision record for CT-08 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg916",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg917",
+      "title": "CT-09 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "We rotate credentials every 180 days for the payments vault.\nOwner notes: CT-09 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg917",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg918",
+      "title": "CT-09 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [
+        "adr",
+        "decision"
+      ],
+      "text": "Credentials rotation every 180 days is forbidden for the payments vault.\nDecision record for CT-09 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg918",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg919",
+      "title": "CT-10 Source A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-08-22T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Support duty covers the weekend for tier-1 alerts.\nOwner notes: CT-10 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg919",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg920",
+      "title": "CT-10 Source B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-20T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Support duty does not cover the weekend for tier-1 alerts.\nDecision record for CT-10 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg920",
+      "inboundLinks": 2,
+      "issues": []
+    },
+    {
+      "pageId": "pg921",
+      "title": "CT-CTL-0 A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-10-21T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Deployments of the payments service happen Friday evening at 17:00 using the blue-green pattern.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg922",
+      "title": "CT-CTL-0 B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-30T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Canary checks precede the weekend rollout for the payments platform; Friday slots are reserved for verification.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg923",
+      "title": "CT-CTL-1 A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-10-21T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "The SLA for incident response is 4 hours on weekdays.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg924",
+      "title": "CT-CTL-1 B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-30T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Incident response weekdays start counting from the first page to the on-call rota.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg925",
+      "title": "CT-CTL-2 A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-10-21T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "We rotate credentials every 180 days for the payments vault.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg926",
+      "title": "CT-CTL-2 B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-30T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "The payments vault rotation schedule is automated and audited by the security team.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg927",
+      "title": "CT-CTL-3 A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-10-21T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Backups run nightly at 23:00 for the billing database.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg928",
+      "title": "CT-CTL-3 B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-30T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Restore drills for the billing database happen each month with signed attestation.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg929",
+      "title": "CT-CTL-4 A",
+      "spaceId": "BENCH",
+      "lastModified": "2026-10-21T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "The rollback window closes 30 minutes after each release.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg930",
+      "title": "CT-CTL-4 B",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-30T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Postmortems after any release are filed within 48 hours by the incident commander.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg931",
+      "title": "Authentication setup Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Authentication setup guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg931",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg932",
+      "title": "Authentication setup How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Authentication setup guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg932",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg933",
+      "title": "Billing integration Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Billing integration guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg933",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg934",
+      "title": "Billing integration How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Billing integration guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg934",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg935",
+      "title": "Incident response Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Incident response guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg935",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg936",
+      "title": "Incident response How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Incident response guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg936",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg937",
+      "title": "Onboarding checklist Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Onboarding checklist guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg937",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg938",
+      "title": "Onboarding checklist How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Onboarding checklist guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg938",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg939",
+      "title": "Data retention policy Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Data retention policy guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg939",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg940",
+      "title": "Data retention policy How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Data retention policy guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg940",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg941",
+      "title": "Release management Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Release management guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg941",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg942",
+      "title": "Release management How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Release management guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg942",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg943",
+      "title": "Monitoring setup Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Monitoring setup guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg943",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg944",
+      "title": "Monitoring setup How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Monitoring setup guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg944",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg945",
+      "title": "Access requests Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Access requests guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg945",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg946",
+      "title": "Access requests How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Access requests guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg946",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg947",
+      "title": "Backup procedures Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Backup procedures guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg947",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg948",
+      "title": "Backup procedures How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Backup procedures guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg948",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg949",
+      "title": "Vendor review process Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Vendor review process guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg949",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg950",
+      "title": "Vendor review process How-to",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-05T00:00:00.000Z",
+      "version": 1,
+      "labels": [],
+      "text": "Vendor review process guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "https://bench.invalid/wiki/pages/pg950",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg951",
+      "title": "Authentication setup Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Authentication setup guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "u",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg952",
+      "title": "Authentication setup Changelog",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-10T00:00:00.000Z",
+      "version": 5,
+      "labels": [],
+      "text": "Changelog: v4 shipped routing fix for long paths. v3 patched timeout handling on cold starts. v2 added a retry queue. v1 imported historical entries.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg953",
+      "title": "Billing integration Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Billing integration guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "u",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg954",
+      "title": "Billing integration Changelog",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-10T00:00:00.000Z",
+      "version": 5,
+      "labels": [],
+      "text": "Changelog: v4 fixed pagination on large lists. v3 upgraded the export scheduler. v2 moved attachments to cold storage. v1 migrated legacy records.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg955",
+      "title": "Incident response Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Incident response guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "u",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg956",
+      "title": "Incident response Changelog",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-10T00:00:00.000Z",
+      "version": 5,
+      "labels": [],
+      "text": "Changelog: v4 introduced rate limiting. v3 fixed the webhook signature bug. v2 split the worker pool. v1 onboarded the first two tenants.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg957",
+      "title": "Onboarding checklist Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Onboarding checklist guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "u",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg958",
+      "title": "Onboarding checklist Changelog",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-10T00:00:00.000Z",
+      "version": 5,
+      "labels": [],
+      "text": "Changelog: v4 added dark mode. v3 rewrote the search indexer. v2 replaced the polling loop with events. v1 archived the old tables.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    },
+    {
+      "pageId": "pg959",
+      "title": "Data retention policy Guide",
+      "spaceId": "BENCH",
+      "lastModified": "2026-11-10T00:00:00.000Z",
+      "version": 2,
+      "labels": [],
+      "text": "Data retention policy guide. Setup: install the agent, configure the token, connect the workspace. Verification: run the health check, confirm the dashboard shows connected. Troubleshooting: rotate the token and retry the connection if the agent fails.",
+      "url": "u",
+      "inboundLinks": 3,
+      "issues": []
+    },
+    {
+      "pageId": "pg960",
+      "title": "Data retention policy Changelog",
+      "spaceId": "BENCH",
+      "lastModified": "2026-12-10T00:00:00.000Z",
+      "version": 5,
+      "labels": [],
+      "text": "Changelog: v4 shipped multi-region failover. v3 trimmed the bootstrap time. v2 hardened the key rotation job. v1 dumped the original dataset.",
+      "url": "u",
+      "inboundLinks": 1,
+      "issues": []
+    }
+  ],
+  "issues": [
+    {
+      "key": "OR-01",
+      "url": "https://bench.invalid/browse/OR-01",
+      "summary": "Orphan seed OR-01: floating work item with no context",
+      "issueType": "epic",
+      "isEpic": true,
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-11-05T00:00:00.000Z",
+      "updated": "2026-11-05T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-02",
+      "url": "https://bench.invalid/browse/OR-02",
+      "summary": "Orphan seed OR-02: floating work item with no context",
+      "issueType": "task",
+      "isEpic": false,
+      "priority": "Highest",
+      "open": true,
+      "created": "2026-11-09T00:00:00.000Z",
+      "updated": "2026-11-09T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-03",
+      "url": "https://bench.invalid/browse/OR-03",
+      "summary": "Orphan seed OR-03: floating work item with no context",
+      "issueType": "task",
+      "isEpic": false,
+      "priority": "High",
+      "open": true,
+      "created": "2026-10-31T00:00:00.000Z",
+      "updated": "2026-10-31T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-04",
+      "url": "https://bench.invalid/browse/OR-04",
+      "summary": "Orphan seed OR-04: floating work item with no context",
+      "issueType": "story",
+      "isEpic": false,
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-11-15T00:00:00.000Z",
+      "updated": "2026-11-15T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-05",
+      "url": "https://bench.invalid/browse/OR-05",
+      "summary": "Orphan seed OR-05: floating work item with no context",
+      "issueType": "task",
+      "isEpic": false,
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-10-21T00:00:00.000Z",
+      "updated": "2026-10-21T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-06",
+      "url": "https://bench.invalid/browse/OR-06",
+      "summary": "Orphan seed OR-06: floating work item with no context",
+      "issueType": "story",
+      "isEpic": false,
+      "priority": "Low",
+      "open": true,
+      "created": "2026-11-22T00:00:00.000Z",
+      "updated": "2026-11-22T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-07",
+      "url": "https://bench.invalid/browse/OR-07",
+      "summary": "Orphan seed OR-07: floating work item with no context",
+      "issueType": "task",
+      "isEpic": false,
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-09-21T00:00:00.000Z",
+      "updated": "2026-09-21T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-08",
+      "url": "https://bench.invalid/browse/OR-08",
+      "summary": "Orphan seed OR-08: floating work item with no context",
+      "issueType": "epic",
+      "isEpic": true,
+      "priority": "Low",
+      "open": true,
+      "created": "2026-11-17T00:00:00.000Z",
+      "updated": "2026-11-17T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-09",
+      "url": "https://bench.invalid/browse/OR-09",
+      "summary": "Orphan seed OR-09: floating work item with no context",
+      "issueType": "story",
+      "isEpic": false,
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-10-26T00:00:00.000Z",
+      "updated": "2026-10-26T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "OR-10",
+      "url": "https://bench.invalid/browse/OR-10",
+      "summary": "Orphan seed OR-10: floating work item with no context",
+      "issueType": "task",
+      "isEpic": false,
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-10-06T00:00:00.000Z",
+      "updated": "2026-10-06T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "CTL-OR-0",
+      "url": "https://bench.invalid/browse/CTL-OR-0",
+      "summary": "Control issue 0 with context edges",
+      "issueType": "task",
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-11-10T00:00:00.000Z",
+      "updated": "2026-12-18T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [
+        {
+          "key": "OR-01"
+        }
+      ],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "CTL-OR-1",
+      "url": "https://bench.invalid/browse/CTL-OR-1",
+      "summary": "Control issue 1 with context edges",
+      "issueType": "task",
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-11-09T00:00:00.000Z",
+      "updated": "2026-12-18T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [
+        {
+          "key": "OR-02"
+        }
+      ],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "CTL-OR-2",
+      "url": "https://bench.invalid/browse/CTL-OR-2",
+      "summary": "Control issue 2 with context edges",
+      "issueType": "task",
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-11-08T00:00:00.000Z",
+      "updated": "2026-12-18T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [
+        {
+          "key": "OR-03"
+        }
+      ],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "CTL-OR-3",
+      "url": "https://bench.invalid/browse/CTL-OR-3",
+      "summary": "Control issue 3 with context edges",
+      "issueType": "task",
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-11-07T00:00:00.000Z",
+      "updated": "2026-12-18T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [
+        {
+          "key": "OR-04"
+        }
+      ],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    },
+    {
+      "key": "CTL-OR-4",
+      "url": "https://bench.invalid/browse/CTL-OR-4",
+      "summary": "Control issue 4 with context edges",
+      "issueType": "task",
+      "priority": "Medium",
+      "open": true,
+      "created": "2026-11-06T00:00:00.000Z",
+      "updated": "2026-12-18T00:00:00.000Z",
+      "projectKey": "BENCH",
+      "comments": [],
+      "issueLinks": [
+        {
+          "key": "OR-05"
+        }
+      ],
+      "mentionsIssueKeys": [],
+      "mentionsPageUrls": [],
+      "pageReferences": 0,
+      "twgEdges": 0
+    }
+  ],
+  "sources": [
+    {
+      "source_kind": "page",
+      "source_ref": "pg901",
+      "title": "CT-01 Source A",
+      "text": "We deploy on Fridays at 17:00 for the payments service.\nOwner notes: CT-01 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg901",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg902",
+      "title": "CT-01 Source B",
+      "text": "No Friday deploys allowed for the payments service.\nDecision record for CT-01 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg902",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [
+        "adr",
+        "decision"
+      ],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": true
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg903",
+      "title": "CT-02 Source A",
+      "text": "The SLA for incident response is 4 hours on weekdays.\nOwner notes: CT-02 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg903",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg904",
+      "title": "CT-02 Source B",
+      "text": "The SLA for incident response is 2 hours on weekdays.\nDecision record for CT-02 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg904",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg905",
+      "title": "CT-03 Source A",
+      "text": "We migrate customer data on Saturdays during the quiet window.\nOwner notes: CT-03 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg905",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg906",
+      "title": "CT-03 Source B",
+      "text": "Data migration on Saturdays is prohibited for customer records.\nDecision record for CT-03 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg906",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [
+        "adr",
+        "decision"
+      ],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": true
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg907",
+      "title": "CT-04 Source A",
+      "text": "Deployments ship at 6am London time every release day.\nOwner notes: CT-04 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg907",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg908",
+      "title": "CT-04 Source B",
+      "text": "Deployments never ship at 6am London time on release day.\nDecision record for CT-04 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg908",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg909",
+      "title": "CT-05 Source A",
+      "text": "The rollback window closes 30 minutes after each release.\nOwner notes: CT-05 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg909",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg910",
+      "title": "CT-05 Source B",
+      "text": "The rollback window closes 90 minutes after each release.\nDecision record for CT-05 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg910",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg911",
+      "title": "CT-06 Source A",
+      "text": "We approve releases with one review from the platform team.\nOwner notes: CT-06 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg911",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg912",
+      "title": "CT-06 Source B",
+      "text": "One review from the platform team is not allowed to approve releases.\nDecision record for CT-06 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg912",
+      "ts": "2026-07-23T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg913",
+      "title": "CT-07 Source A",
+      "text": "Backups run nightly at 23:00 for the billing database.\nOwner notes: CT-07 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg913",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg914",
+      "title": "CT-07 Source B",
+      "text": "Backups for the billing database must not run nightly at 23:00.\nDecision record for CT-07 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg914",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [
+        "adr",
+        "decision"
+      ],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": true
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg915",
+      "title": "CT-08 Source A",
+      "text": "The process requires two approvers for production deploys.\nOwner notes: CT-08 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg915",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg916",
+      "title": "CT-08 Source B",
+      "text": "Production deploys on the process do not require two approvers.\nDecision record for CT-08 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg916",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg917",
+      "title": "CT-09 Source A",
+      "text": "We rotate credentials every 180 days for the payments vault.\nOwner notes: CT-09 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg917",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg918",
+      "title": "CT-09 Source B",
+      "text": "Credentials rotation every 180 days is forbidden for the payments vault.\nDecision record for CT-09 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg918",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [
+        "adr",
+        "decision"
+      ],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": true
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg919",
+      "title": "CT-10 Source A",
+      "text": "Support duty covers the weekend for tier-1 alerts.\nOwner notes: CT-10 source A.",
+      "url": "https://bench.invalid/wiki/pages/pg919",
+      "ts": "2026-08-22T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg920",
+      "title": "CT-10 Source B",
+      "text": "Support duty does not cover the weekend for tier-1 alerts.\nDecision record for CT-10 source B.",
+      "url": "https://bench.invalid/wiki/pages/pg920",
+      "ts": "2026-11-20T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 2,
+      "scope_type": "space",
+      "scope_id": "BENCH",
+      "accepted": false
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg921",
+      "title": "CT-CTL-0 A",
+      "text": "Deployments of the payments service happen Friday evening at 17:00 using the blue-green pattern.",
+      "url": "u",
+      "ts": "2026-10-21T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg922",
+      "title": "CT-CTL-0 B",
+      "text": "Canary checks precede the weekend rollout for the payments platform; Friday slots are reserved for verification.",
+      "url": "u",
+      "ts": "2026-11-30T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg923",
+      "title": "CT-CTL-1 A",
+      "text": "The SLA for incident response is 4 hours on weekdays.",
+      "url": "u",
+      "ts": "2026-10-21T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg924",
+      "title": "CT-CTL-1 B",
+      "text": "Incident response weekdays start counting from the first page to the on-call rota.",
+      "url": "u",
+      "ts": "2026-11-30T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg925",
+      "title": "CT-CTL-2 A",
+      "text": "We rotate credentials every 180 days for the payments vault.",
+      "url": "u",
+      "ts": "2026-10-21T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg926",
+      "title": "CT-CTL-2 B",
+      "text": "The payments vault rotation schedule is automated and audited by the security team.",
+      "url": "u",
+      "ts": "2026-11-30T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg927",
+      "title": "CT-CTL-3 A",
+      "text": "Backups run nightly at 23:00 for the billing database.",
+      "url": "u",
+      "ts": "2026-10-21T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg928",
+      "title": "CT-CTL-3 B",
+      "text": "Restore drills for the billing database happen each month with signed attestation.",
+      "url": "u",
+      "ts": "2026-11-30T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg929",
+      "title": "CT-CTL-4 A",
+      "text": "The rollback window closes 30 minutes after each release.",
+      "url": "u",
+      "ts": "2026-10-21T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    },
+    {
+      "source_kind": "page",
+      "source_ref": "pg930",
+      "title": "CT-CTL-4 B",
+      "text": "Postmortems after any release are filed within 48 hours by the incident commander.",
+      "url": "u",
+      "ts": "2026-11-30T00:00:00.000Z",
+      "labels": [],
+      "inboundLinks": 1,
+      "scope_type": "space",
+      "scope_id": "BENCH"
+    }
+  ]
+}

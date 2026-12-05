@@ -1,0 +1,365 @@
+{
+  "registered_at": "2026-12-20T00:00:00Z",
+  "cases": [
+    {
+      "seed_key": "ST-01",
+      "type": "staleness",
+      "severity": "S1",
+      "subject_refs": [
+        "pg001"
+      ]
+    },
+    {
+      "seed_key": "ST-02",
+      "type": "staleness",
+      "severity": "S2",
+      "subject_refs": [
+        "pg002"
+      ]
+    },
+    {
+      "seed_key": "ST-03",
+      "type": "staleness",
+      "severity": "S1",
+      "subject_refs": [
+        "pg003"
+      ]
+    },
+    {
+      "seed_key": "ST-04",
+      "type": "staleness",
+      "severity": "S2",
+      "subject_refs": [
+        "pg004"
+      ]
+    },
+    {
+      "seed_key": "ST-05",
+      "type": "staleness",
+      "severity": "S1",
+      "subject_refs": [
+        "pg005"
+      ]
+    },
+    {
+      "seed_key": "ST-06",
+      "type": "staleness",
+      "severity": "S2",
+      "subject_refs": [
+        "pg006"
+      ]
+    },
+    {
+      "seed_key": "ST-07",
+      "type": "staleness",
+      "severity": "S1",
+      "subject_refs": [
+        "pg007"
+      ]
+    },
+    {
+      "seed_key": "ST-08",
+      "type": "staleness",
+      "severity": "S2",
+      "subject_refs": [
+        "pg008"
+      ]
+    },
+    {
+      "seed_key": "ST-09",
+      "type": "staleness",
+      "severity": "S1",
+      "subject_refs": [
+        "pg009"
+      ]
+    },
+    {
+      "seed_key": "ST-10",
+      "type": "staleness",
+      "severity": "S2",
+      "subject_refs": [
+        "pg010"
+      ]
+    },
+    {
+      "seed_key": "OR-01",
+      "type": "orphan",
+      "severity": "S1",
+      "subject_refs": [
+        "OR-01"
+      ]
+    },
+    {
+      "seed_key": "OR-02",
+      "type": "orphan",
+      "severity": "S1",
+      "subject_refs": [
+        "OR-02"
+      ]
+    },
+    {
+      "seed_key": "OR-03",
+      "type": "orphan",
+      "severity": "S1",
+      "subject_refs": [
+        "OR-03"
+      ]
+    },
+    {
+      "seed_key": "OR-04",
+      "type": "orphan",
+      "severity": "S2",
+      "subject_refs": [
+        "OR-04"
+      ]
+    },
+    {
+      "seed_key": "OR-05",
+      "type": "orphan",
+      "severity": "S2",
+      "subject_refs": [
+        "OR-05"
+      ]
+    },
+    {
+      "seed_key": "OR-06",
+      "type": "orphan",
+      "severity": "S2",
+      "subject_refs": [
+        "OR-06"
+      ]
+    },
+    {
+      "seed_key": "OR-07",
+      "type": "orphan",
+      "severity": "S2",
+      "subject_refs": [
+        "OR-07"
+      ]
+    },
+    {
+      "seed_key": "OR-08",
+      "type": "orphan",
+      "severity": "S1",
+      "subject_refs": [
+        "OR-08"
+      ]
+    },
+    {
+      "seed_key": "OR-09",
+      "type": "orphan",
+      "severity": "S2",
+      "subject_refs": [
+        "OR-09"
+      ]
+    },
+    {
+      "seed_key": "OR-10",
+      "type": "orphan",
+      "severity": "S2",
+      "subject_refs": [
+        "OR-10"
+      ]
+    },
+    {
+      "seed_key": "CT-01",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg901",
+        "pg902"
+      ],
+      "winner": "pg902"
+    },
+    {
+      "seed_key": "CT-02",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg903",
+        "pg904"
+      ],
+      "winner": "pg904"
+    },
+    {
+      "seed_key": "CT-03",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg905",
+        "pg906"
+      ],
+      "winner": "pg906"
+    },
+    {
+      "seed_key": "CT-04",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg907",
+        "pg908"
+      ],
+      "winner": "pg908"
+    },
+    {
+      "seed_key": "CT-05",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg909",
+        "pg910"
+      ],
+      "winner": "pg910"
+    },
+    {
+      "seed_key": "CT-06",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg911",
+        "pg912"
+      ],
+      "winner": "pg911"
+    },
+    {
+      "seed_key": "CT-07",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg913",
+        "pg914"
+      ],
+      "winner": "pg914"
+    },
+    {
+      "seed_key": "CT-08",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg915",
+        "pg916"
+      ],
+      "winner": "pg916"
+    },
+    {
+      "seed_key": "CT-09",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg917",
+        "pg918"
+      ],
+      "winner": "pg918"
+    },
+    {
+      "seed_key": "CT-10",
+      "type": "contradiction",
+      "severity": "S1",
+      "subject_refs": [
+        "pg919",
+        "pg920"
+      ],
+      "winner": "pg920"
+    },
+    {
+      "seed_key": "DP-01",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg931",
+        "pg932"
+      ],
+      "canonical": "pg931"
+    },
+    {
+      "seed_key": "DP-02",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg933",
+        "pg934"
+      ],
+      "canonical": "pg933"
+    },
+    {
+      "seed_key": "DP-03",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg935",
+        "pg936"
+      ],
+      "canonical": "pg935"
+    },
+    {
+      "seed_key": "DP-04",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg937",
+        "pg938"
+      ],
+      "canonical": "pg937"
+    },
+    {
+      "seed_key": "DP-05",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg939",
+        "pg940"
+      ],
+      "canonical": "pg939"
+    },
+    {
+      "seed_key": "DP-06",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg941",
+        "pg942"
+      ],
+      "canonical": "pg941"
+    },
+    {
+      "seed_key": "DP-07",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg943",
+        "pg944"
+      ],
+      "canonical": "pg943"
+    },
+    {
+      "seed_key": "DP-08",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg945",
+        "pg946"
+      ],
+      "canonical": "pg945"
+    },
+    {
+      "seed_key": "DP-09",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg947",
+        "pg948"
+      ],
+      "canonical": "pg947"
+    },
+    {
+      "seed_key": "DP-10",
+      "type": "duplicate",
+      "severity": "S3",
+      "subject_refs": [
+        "pg949",
+        "pg950"
+      ],
+      "canonical": "pg949"
+    }
+  ]
+}
